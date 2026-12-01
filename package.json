@@ -689,7 +689,7 @@
 	"license": "MIT",
 	"dependencies": {
 		"clean-css": ">=3.4.19",
-		"html-minifier": ">=3.0.3",
+		"html-minifier": ">=5.0.1",
 		"terser": "^5.27.0"
 	},
 	"devDependencies": {
